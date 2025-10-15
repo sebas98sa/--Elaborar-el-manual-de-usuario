@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GA10-220501097-AA10-EV01 - Manual de Usuario</title>
+  <!-- Carga de Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Configuración de fuente y estilo base (Dark Theme) */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a; /* Fondo azul oscuro (Slate Dark) */
+      color: #e2e8f0; /* Texto claro */
+      line-height: 1.6;
+    }
+    .header-title {
+      color: #93c5fd; /* Azul de acento */
+      font-weight: 800;
+    }
+    .step-card {
+      background-color: #1e293b; /* Tarjeta más oscura */
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      border-left: 5px solid #93c5fd; /* Barra de color para destacar */
+    }
+    .step-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(147, 197, 253, 0.2);
+    }
+    .section-heading {
+      position: relative;
+      padding-bottom: 0.5rem;
+      margin-bottom: 2rem;
+      color: #93c5fd;
+      font-weight: 700;
+      border-bottom: 2px solid #334155;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Encabezado Principal (Hero Section) - Énfasis en la Usabilidad -->
+<header class="bg-[#1e293b] py-24 shadow-xl">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold header-title mb-4 leading-tight">
+      GUÍA DE ADOPCIÓN Y USO DEL SISTEMA
+    </h1>
+    <p class="text-xl sm:text-2xl text-[#94a3b8] mb-8">
+      Manual de Usuario: <span class="text-white font-extrabold">GA10-220501097-AA10-EV01</span>
+    </p>
+    <p class="max-w-4xl mx-auto text-lg text-[#cbd5e1] mb-10">
+      Este manual está diseñado para asegurar que cada usuario pueda **maximizar la eficiencia** al interactuar con el aplicativo. Sigue esta guía paso a paso para dominar todas las funcionalidades clave del sistema.
+    </p>
+    <a href="#ingreso" class="mt-8 inline-block bg-[#93c5fd] text-[#1e293b] font-bold py-3 px-8 rounded-full text-lg shadow-lg hover:bg-[#60a5fa] transition duration-300 transform hover:scale-105">
+      Comenzar con el Ingreso &darr;
+    </a>
+  </div>
+</header>
+
+<!-- 1. Instrucciones de Ingreso y Componentes Principales -->
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+  <section class="mb-16" id="ingreso">
+    <h2 class="text-4xl section-heading">1. Acceso e Interfaz General</h2>
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Instrucciones de Ingreso (Login) -->
+      <div class="step-card p-6 rounded-xl">
+        <h3 class="text-2xl font-bold text-white mb-4 flex items-center">
+          <span class="text-3xl mr-3">🔑</span>
+          Instrucciones de Ingreso (Login)
+        </h3>
+        <p class="text-[#a0aec0] mb-4">
+          Detalle el proceso seguro y los posibles escenarios de recuperación de contraseña.
+        </p>
+        <ol class="list-decimal list-inside space-y-3 text-md text-[#cbd5e1] pl-4">
+          <li>**Navegación:** Acceda a la URL principal: <code class="bg-[#334155] p-1 rounded">app.sistema-sena.com</code>.</li>
+          <li>**Credenciales:** Ingrese su <strong class="text-[#93c5fd]">Usuario Institucional</strong> y su contraseña.</li>
+          <li>**Validación:** El sistema validará sus credenciales contra el servicio de autenticación central.</li>
+          <li>**Recuperación:** En caso de olvido, haga clic en "¿Olvidó su contraseña?" y siga el flujo de correo electrónico.</li>
+        </ol>
+        <p class="text-xs mt-4 text-[#64748b]">
+          *Requisito: La sesión expira tras 30 minutos de inactividad por seguridad.*
+        </p>
+      </div>
+
+      <!-- Descripciones de Alto Nivel y Particulares (Menús) -->
+      <div class="step-card p-6 rounded-xl">
+        <h3 class="text-2xl font-bold text-white mb-4 flex items-center">
+          <span class="text-3xl mr-3">🌐</span>
+          Navegación y Componentes (Menús)
+        </h3>
+        <p class="text-[#a0aec0] mb-4">
+          Descripciones de alto nivel de los componentes, menús y submenús del aplicativo.
+        </p>
+        <ul class="space-y-3 text-md text-[#cbd5e1] pl-4">
+          <li class="border-b border-[#334155] pb-2">
+            <strong class="text-[#93c5fd]">Dashboard:</strong> Vista inicial con métricas clave y alertas. (Ver Guía de Métricas)
+          </li>
+          <li class="border-b border-[#334155] pb-2">
+            <strong class="text-[#93c5fd]">Módulo de Gestión:</strong> Acceso a CRUDs y administración de datos maestros.
+          </li>
+          <li class="border-b border-[#334155] pb-2">
+            <strong class="text-[#93c5fd]">Menú 'Reportes':</strong> Acceso a submenús de consultas avanzadas y exportación de datos (CSV, PDF).
+          </li>
+        </ul>
+        <a href="#" class="mt-4 text-[#93c5fd] font-medium hover:underline block text-sm">Ver Glosario de la Interfaz &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Guía sobre Uso de Funciones: Ingreso y Consulta de Información -->
+  <section class="mb-16" id="funciones">
+    <h2 class="text-4xl section-heading">2. Guía de Uso: Ingreso y Consulta de Información</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Tarjeta: Ingreso de Datos (Crear/Guardar) -->
+      <div class="card bg-[#1e293b] p-6 rounded-xl shadow-lg hover:border-b-4 hover:border-[#93c5fd]">
+        <h3 class="text-2xl font-semibold text-white mb-3 flex items-center">
+          <span class="text-3xl mr-2">➕</span> Ingreso (Data Entry)
+        </h3>
+        <p class="text-[#a0aec0] mb-4 text-sm">
+          Instrucciones sobre la correcta entrada de datos y validaciones de formulario.
+        </p>
+        <div class="bg-[#0f172a] p-3 rounded-md text-sm text-center mb-4">
+          <p class="text-[#cbd5e1] italic">
+            [ Placeholder: Captura de pantalla de un formulario de ingreso de datos ]
+          </p>
+        </div>
+        <ul class="list-disc list-inside text-xs text-[#cbd5e1]">
+          <li>Identificación de campos obligatorios (*).</li>
+          <li>Uso de formatos estándar (Fechas AAAA-MM-DD).</li>
+          <li>Ejecución de la función 'Guardar' y manejo de mensajes de éxito/error.</li>
+        </ul>
+        <a href="#" class="mt-4 text-[#93c5fd] font-medium hover:underline block text-sm">Ver Tutorial de Ingreso &rarr;</a>
+      </div>
+
+      <!-- Tarjeta: Consulta de Información (Búsqueda/Filtros) -->
+      <div class="card bg-[#1e293b] p-6 rounded-xl shadow-lg hover:border-b-4 hover:border-[#93c5fd]">
+        <h3 class="text-2xl font-semibold text-white mb-3 flex items-center">
+          <span class="text-3xl mr-2">🔍</span> Consulta (Query)
+        </h3>
+        <p class="text-[#a0aec0] mb-4 text-sm">
+          Uso de la barra de búsqueda avanzada, filtros dinámicos y ordenamiento de columnas.
+        </p>
+        <div class="bg-[#0f172a] p-3 rounded-md text-sm text-center mb-4">
+          <p class="text-[#cbd5e1] italic">
+            [ Placeholder: Captura de pantalla de la tabla de resultados con filtros ]
+          </p>
+        </div>
+        <ul class="list-disc list-inside text-xs text-[#cbd5e1]">
+          <li>Aplicación de filtros múltiples.</li>
+          <li>Guardar búsquedas frecuentes.</li>
+          <li>Exportación de resultados a formatos (.xlsx, .pdf).</li>
+        </ul>
+        <a href="#" class="mt-4 text-[#93c5fd] font-medium hover:underline block text-sm">Guía de Filtros Avanzados &rarr;</a>
+      </div>
+
+      <!-- Tarjeta: Modificación y Eliminación (CRUD) -->
+      <div class="card bg-[#1e293b] p-6 rounded-xl shadow-lg hover:border-b-4 hover:border-[#93c5fd]">
+        <h3 class="text-2xl font-semibold text-white mb-3 flex items-center">
+          <span class="text-3xl mr-2">✏️</span> Edición y Eliminación
+        </h3>
+        <p class="text-[#a0aec0] mb-4 text-sm">
+          Instrucciones para modificar registros existentes y procesos de eliminación (con doble confirmación).
+        </p>
+        <div class="bg-[#0f172a] p-3 rounded-md text-sm text-center mb-4">
+          <p class="text-[#cbd5e1] italic">
+            [ Placeholder: Captura de pantalla del modal de confirmación de eliminación ]
+          </p>
+        </div>
+        <ul class="list-disc list-inside text-xs text-[#cbd5e1]">
+          <li>Acceso a la vista de edición (botón "Editar").</li>
+          <li>Restricciones de permisos para la modificación.</li>
+          <li>Proceso de borrado lógico y borrado físico.</li>
+        </ul>
+        <a href="#" class="mt-4 text-[#93c5fd] font-medium hover:underline block text-sm">Ver Políticas de Seguridad &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Flujos de Trabajo (Workflows) -->
+  <section class="mb-16" id="flujos">
+    <h2 class="text-4xl section-heading">3. Flujos de Trabajo (Workflows) Críticos</h2>
+    <p class="text-[#a0aec0] mb-8 max-w-4xl">
+      Los flujos de trabajo detallan secuencias de tareas para completar un proceso de negocio específico (ej. "Creación de un Nuevo Proyecto" o "Aprobación de Solicitud").
+    </p>
+
+    <div class="space-y-8">
+      <!-- Flujo 1: Ejemplo de Proceso Clave -->
+      <div class="step-card p-6 rounded-xl border-l-8 border-[#10b981]"> <!-- Verde para Proceso -->
+        <h3 class="text-2xl font-bold text-white mb-4 flex items-center">
+          <span class="text-3xl mr-3 text-[#10b981]">🚀</span> Flujo 1: Creación y Despliegue de un Nuevo Ítem
+        </h3>
+        <p class="text-[#a0aec0] mb-4">
+          Guía paso a paso desde la inicialización del formulario hasta la publicación final del ítem en el sistema.
+        </p>
+        <div class="bg-[#0f172a] p-4 rounded-md text-sm overflow-x-auto">
+          <div class="flex items-center space-x-4 text-white">
+            <span class="font-bold whitespace-nowrap">Inicio (Rol: Editor)</span>
+            <span class="text-yellow-400">→</span>
+            <span class="whitespace-nowrap">Ingreso de Metadatos</span>
+            <span class="text-yellow-400">→</span>
+            <span class="whitespace-nowrap">Adjuntar Documentos</span>
+            <span class="text-yellow-400">→</span>
+            <span class="whitespace-nowrap">Enviar a Revisión (Rol: Aprobador)</span>
+            <span class="text-yellow-400">→</span>
+            <span class="whitespace-nowrap font-bold text-[#10b981]">Fin (Publicación)</span>
+          </div>
+        </div>
+        <a href="#" class="mt-4 text-[#93c5fd] font-medium hover:underline block text-sm">Ver Diagrama de Actividad del Flujo &rarr;</a>
+      </div>
+
+      <!-- Flujo 2: Ejemplo de Proceso de Mantenimiento -->
+      <div class="step-card p-6 rounded-xl border-l-8 border-[#f97316]"> <!-- Naranja para Mantenimiento -->
+        <h3 class="text-2xl font-bold text-white mb-4 flex items-center">
+          <span class="text-3xl mr-3 text-[#f97316]">⚙️</span> Flujo 2: Generación y Exportación de Reporte Mensual
+        </h3>
+        <p class="text-[#a0aec0] mb-4">
+          Instrucciones para la configuración de parámetros y la obtención del informe periódico.
+        </p>
+        <a href="#" class="mt-4 text-[#93c5fd] font-medium hover:underline block text-sm">Manual de Reportes Analíticos &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Referencia y Anexos -->
+  <section class="mb-16 bg-[#1e293b] p-8 rounded-xl shadow-lg border border-[#334155]">
+    <h2 class="text-4xl section-heading">4. Anexos y Referencias Regulatorias</h2>
+    <p class="text-[#a0aec0] max-w-5xl mb-6">
+      Este manual sigue las directrices de documentación de sistemas de información, asegurando su claridad y exhaustividad.
+    </p>
+    <div class="flex items-center bg-[#0f172a] p-4 rounded-lg border border-[#334155]">
+      <span class="text-4xl mr-4 text-[#93c5fd]">📚</span>
+      <div>
+        <p class="font-bold text-white">Referencia Obligatoria (DNP):</p>
+        <p class="text-sm text-[#a0aec0]">
+          Guía para la elaboración de manuales de usuario de los sistemas de información (DNP).
+        </p>
+        <a href="https://bit.ly/31aMsek" target="_blank" class="text-[#93c5fd] hover:underline text-sm font-medium">
+          Acceder a la Guía DNP (Enlace bit.ly/31aMsek) &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#1e293b] py-8 border-t border-[#334155]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-[#a0aec0]">
+    <p>&copy; 2025 [Tu Nombre] | Manual de Usuario | Programa de Formación SENA.</p>
+  </div>
+</footer>
+
+</body>
+</html>
